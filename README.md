@@ -1,8 +1,8 @@
 # Sprout Hollow — A Garden of Seasons
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-7ec850)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![game](https://img.shields.io/badge/game-2D%20canvas-4aa8dd)](https://make.fun/bounty/best-gardening-game-20261201-2200)
-[![offline](https://img.shields.io/badge/plays-offline-static%20files-f2b63d)](https://make.fun/bounty/best-gardening-game-20261201-2200)
+[![make.fun · best-gardening-game-20261201-2200](https://make.fun/badge/best-gardening-game-20261201-2200.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![rank](https://make.fun/badge/best-gardening-game-20261201-2200/XauWinner/sprout-hollow/rank.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
+[![reward](https://make.fun/badge/best-gardening-game-20261201-2200/XauWinner/sprout-hollow/reward.svg)](https://make.fun/bounty/best-gardening-game-20261201-2200?utm_source=github&utm_medium=readme&utm_campaign=best-gardening-game-20261201-2200)
 
 A complete, original 2D gardening game for the make.fun bounty
 **“Make the best gardening game”** ($100). Twelve beds, five crops, four seasons,
